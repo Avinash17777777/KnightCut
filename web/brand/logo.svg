@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="96" viewBox="0 0 430 96" role="img" aria-label="KnightCut">
+<defs>
+ <linearGradient id="shield" x1="8" y1="4" x2="86" y2="92" gradientUnits="userSpaceOnUse"><stop stop-color="#75B7FF"/><stop offset=".55" stop-color="#3978E8"/><stop offset="1" stop-color="#1D3F91"/></linearGradient>
+ <linearGradient id="steel" x1="112" y1="18" x2="355" y2="78" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".55" stop-color="#D7E3F5"/><stop offset="1" stop-color="#8FA9D0"/></linearGradient>
+</defs>
+<path d="M47 3 88 19v27c0 22-16 38-41 47C22 84 6 68 6 46V19L47 3Z" fill="#101D34" stroke="#477BCB" stroke-width="2"/>
+<path d="M47 10 80 23v22c0 17-12 30-33 39C26 75 14 62 14 45V23L47 10Z" fill="url(#shield)"/>
+<path d="M28 34 47 24l19 10-4 25-15 12-15-12-4-25Z" fill="#EAF2FF" stroke="#B7D0F6" stroke-width="1.5"/>
+<path d="m28 34 19 8 19-8M47 42v29M33 49l14 6 14-6" fill="none" stroke="#24477F" stroke-width="4" stroke-linejoin="round"/>
+<path d="m37 31 10-5 10 5-3 8H40l-3-8Z" fill="#FFFFFF"/>
+<path d="M39 48h16l-2 10-6 5-6-5-2-10Z" fill="#9DB7DE"/>
+<circle cx="47" cy="47" r="2.5" fill="#18325D"/>
+<text x="108" y="61" font-family="Inter,Segoe UI,sans-serif" font-size="43" font-weight="800" letter-spacing="-2.2" fill="url(#steel)">Knight</text>
+<text x="245" y="61" font-family="Inter,Segoe UI,sans-serif" font-size="43" font-weight="800" letter-spacing="-2.2" fill="#65A7FF">Cut</text>
+<text x="112" y="82" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#9CB2D4">CLIP WITH PRECISION</text>
+</svg>
